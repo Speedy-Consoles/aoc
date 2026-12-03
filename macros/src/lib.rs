@@ -94,7 +94,7 @@ use std::{
 
 fn main() {
     let mut args = env::args();
-    assert_eq!(args.len(), 2);
+    assert_eq!(args.len(), 2, "the only argument must be the puzzle name");
     let puzzle_name = args.nth(1).unwrap();
     let solution = match puzzle_name.as_str() {"#;
 
